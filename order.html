@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Order - WebbyDrei</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header class="navbar">
+      <div class="logo">WebbyDrei</div>
+      <nav>
+          <a href="index.html">Home</a>
+          <a href="service.html">Service</a>
+          <a href="order.html" aria-current="page">Order</a>
+          <a href= "profile.html">Profile</a>
+          <a href= "login.html">Login</a>
+      </nav>
+  </header>
+
+  <section class="order">
+    <h1>Order Website</h1>
+
+    <form class="order-grid" action="#" method="post">
+
+        <!-- LEFT FORM -->
+        <div class="order-left">
+            <label>Name</label>
+            <input type="text" name="name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" required>
+
+            <label>Payment</label>
+            <select id="paymentSelect" name="payment" required>
+                <option value="">Pilih Metode</option>
+                <option value="qris">QRIS</option>
+                <option value="va">Virtual Account</option>
+            </select>
+
+            <!-- PAYMENT RESULT -->
+            <div id="paymentResult"></div>
+
+            <label>Description</label>
+            <textarea name="description" required></textarea>
+        </div>
+
+        <!-- RIGHT CART -->
+        <div class="order-right">
+            <div class="cart-icon">🛒</div>
+
+            <div class="cart-item">
+                <div class="cart-img"></div>
+                <div class="cart-info">
+                    <strong>Nama Produk</strong>
+                    <span>x1</span>
+                </div>
+            </div>
+
+            <p class="estimasi-text">Estimasi 3–4 hari</p>
+            <button type="submit" class="order-submit">Submit</button>
+        </div>
+    </form>
+
+    <div class="rating-section">
+      <h2>Rate Our Service</h2>
+      <div class="stars">
+          <input type="radio" name="rating" id="star5" value="5" required>
+          <label for="star5">★</label>
+
+          <input type="radio" name="rating" id="star4" value="4">
+          <label for="star4">★</label>
+
+          <input type="radio" name="rating" id="star3" value="3">
+          <label for="star3">★</label>
+
+          <input type="radio" name="rating" id="star2" value="2">
+          <label for="star2">★</label>
+
+          <input type="radio" name="rating" id="star1" value="1">
+          <label for="star1">★</label>
+      </div>
+  </div>
+  </section>
+
+  <footer class="footer">
+      <div class="footer-content">
+          <div class="footer-left">
+              <p>Alamat: Creative District No. 21, Jakarta, Indonesia</p>
+              <p>Phone: +62 812 3456 7890</p>
+              <p>Email: hello.world@gmail.com</p>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <small>© 2024 Webby Drei. All rights reserved.</small>
+      </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

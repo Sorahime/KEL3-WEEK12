@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Service - WebbyDrei</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">WebbyDrei</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="service.html" aria-current="page">Service</a>
+          <a href="order.html">Order</a>
+          <a href= "profile.html">Profile</a>
+          <a href= "login.html">Login</a>
+      </nav>
+    </header>
+
+    <!-- SERVICE FORM -->
+    <section class="service">
+    <h1 class="service-title">Custom Website</h1>
+
+    <form class="service-form">
+
+        <div class="service-grid">
+
+            <!-- LEFT -->
+            <div class="service-left">
+                <div class="field">
+                    <label>Name</label>
+                    <input type="text" placeholder="Masukkan nama">
+                </div>
+
+                <div class="field">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Masukkan Email">
+                </div>
+
+                <div class="field">
+                    <label>Website Type</label>
+                    <select>
+                        <option>Select Type</option>
+                        <option>Company Profile</option>
+                        <option>Portfolio</option>
+                        <option>E-Commerce</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                <label>Color Palette</label>
+                    <div class="color-palette">
+                        <div class="color-item">
+                            <input type="color" value="#3b5bdb">
+                            <input type="text" value="#3b5bdb" readonly>
+                        </div>
+
+                        <div class="color-item">
+                            <input type="color" value="#b6c5ff">
+                            <input type="text" value="#b6c5ff" readonly>
+                        </div>
+
+                        <div class="color-item">
+                            <input type="color" value="#ffffff">
+                            <input type="text" value="#ffffff" readonly>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="field">
+                    <label>Navigation</label>
+                    <textarea class="nav-box" placeholder="Masukkan Navigasi"></textarea>
+                </div>
+            </div>
+
+            <!-- DIVIDER -->
+            <div class="service-divider"></div>
+
+            <!-- RIGHT -->
+            <div class="service-right">
+                <label class="upload-title">Media Inspiration</label>
+
+                <label class="upload-box">
+                    <input type="file" accept="application/pdf">
+                    <span>Upload</span>
+                </label>
+
+                <small class="upload-note">PDF only · Max 10MB</small>
+            </div>
+
+        </div>
+
+        <!-- DESCRIPTION -->
+        <div class="service-desc">
+            <label>Description</label>
+            <textarea placeholder="Masukkan Deskripsi"></textarea>
+        </div>
+
+        <div class="service-action">
+            <button type="submit">Submit</button>
+        </div>
+
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <p>Alamat: Creative District No. 21, Jakarta, Indonesia</p>
+                <p>Phone: +62 812 3456 7890</p>
+                <p>Email: hello.world@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2024 Webby Drei. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
