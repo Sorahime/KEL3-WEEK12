@@ -1,0 +1,95 @@
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 60px 30px;
+    }
+
+    .video-box {
+        max-width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+
+    .template-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact {
+        padding: 70px 30px;
+    }
+
+    .contact-form {
+        padding: 30px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-action {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 25px 30px;
+    }
+
+    .footer-content {
+        justify-content: center;
+    }
+
+    .footer-left {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .service {
+        padding: 70px 30px;
+    }
+
+    .service-grid {
+        flex-direction: column;
+    }
+
+    .service-divider {
+        display: none;
+    }
+
+    .upload-box {
+        height: 200px;
+    }
+
+    .service-action {
+        justify-content: center;
+    }
+
+    .service-action button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .order-grid {
+        flex-direction: column;
+    }
+
+    .order-right {
+        width: 100%;
+        position: static;
+    }
+
+    .order-submit {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+    }
+}
